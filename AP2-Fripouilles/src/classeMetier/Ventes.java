@@ -49,13 +49,14 @@ public class Ventes {
 
 
 //Method
-    public void ajouterArticle(Article a) {
-        this.articles.add(a);
+    public void ajouterArticle(Article UnArticle) {
+        this.articles.add(UnArticle);
     }
 
     public List<Article> getCatalogue() {
         return this.articles;
     }
+    
 	@Override
 	public String toString() {
 		return "Ventes [idVente=" + idVente + ", intitule=" + intitule + ", dateDebut=" + dateDebut + ", dateFin="
@@ -63,3 +64,4 @@ public class Ventes {
 	}
     
 }
+   
