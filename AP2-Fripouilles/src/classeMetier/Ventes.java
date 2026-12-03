@@ -1,3 +1,4 @@
+package classeMetier;
 import java.time.LocalDate;
 import java.util.ArrayList;
 import java.util.List;
@@ -8,7 +9,7 @@ public class Ventes {
     private LocalDate dateDebut;
     private LocalDate dateFin;
     
-    // ReprÃ©sente l'association  avec la classe Article
+    // Représente l'association  avec la classe Article
     private List<Article> articles;
 //Constructor
     public Ventes(int idVente, String intitule, LocalDate dateDebut, LocalDate dateFin) {
@@ -49,14 +50,13 @@ public class Ventes {
 
 
 //Method
-    public void ajouterArticle(Article UnArticle) {
-        this.articles.add(UnArticle);
+    public void ajouterArticle(Article a) {
+        this.articles.add(a);
     }
 
     public List<Article> getCatalogue() {
         return this.articles;
     }
-    
 	@Override
 	public String toString() {
 		return "Ventes [idVente=" + idVente + ", intitule=" + intitule + ", dateDebut=" + dateDebut + ", dateFin="
@@ -64,4 +64,3 @@ public class Ventes {
 	}
     
 }
-   

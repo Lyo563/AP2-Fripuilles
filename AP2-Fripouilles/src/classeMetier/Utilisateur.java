@@ -7,6 +7,7 @@ public class Utilisateur {
 	private String prenom;
 	private String login;
 	private String mdp;
+	private Role role;
 	
 	//Constructeur
 	/**
